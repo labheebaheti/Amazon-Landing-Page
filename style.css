@@ -143,3 +143,60 @@ body {
   margin: 6px 0;
   cursor: pointer;
 }
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 6px;
+    gap: 5px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .nav-logo img {
+    width: 70px;
+  }
+
+  .nav-address,
+  .nav-signin,
+  .nav-returns,
+  .nav-cart {
+    font-size: 11px;
+    margin: 0 4px;
+    white-space: nowrap;
+  }
+
+  .nav-search {
+    flex: 1;
+    min-width: 180px;
+    margin: 0 5px;
+  }
+
+  .nav-search select,
+  .nav-search input,
+  .nav-search button {
+    padding: 6px;
+    font-size: 11px;
+  }
+
+  /* SECOND NAVBAR */
+  .panel {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 8px;
+  }
+
+  .panel-options {
+    display: inline-flex;
+  }
+
+  .panel-options p {
+    margin: 0 8px;
+    font-size: 12px;
+  }
+
+  /* SHOP SECTION */
+  .shop-section {
+    grid-template-columns: 1fr;
+  }
+}
